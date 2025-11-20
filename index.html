@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>🌐 Alghareeb Number — الغريب نمبر</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { font-family: Tahoma, system-ui, sans-serif; background:#0f172a; color:#e5e7eb; margin:0; }
+    a { color: inherit; text-decoration: none; }
+    header { background:#111827; padding:30px 16px; text-align:center; border-bottom:1px solid #1f2937; }
+    header h1 { font-size:42px; color:#93c5fd; margin:0 0 6px; }
+    header p { margin:0; color:#cbd5e1; font-size:18px; }
+    nav { background:#1f2937; display:flex; flex-wrap:wrap; gap:10px; justify-content:center; padding:12px; position:sticky; top:0; z-index:10; }
+    nav a { padding:10px 14px; border-radius:10px; font-weight:800; }
+    nav a:hover { background:#0b1220; border:1px solid #334155; }
+    main { max-width:1280px; margin:0 auto; padding:16px; }
+    section { background:#1f2937; border-radius:16px; padding:22px; margin:16px 0; box-shadow:0 6px 24px rgba(0,0,0,0.25); }
+    h2 { color:#60a5fa; font-size:28px; margin:0 0 12px; }
+    p { color:#e5e7eb; line-height:1.7; }
+    .muted { color:#9ca3af; font-size:13px; }
+    .grid { display:flex; flex-wrap:wrap; gap:16px; }
+    .card { background:#0b1220; border:1px solid #334155; border-radius:14px; padding:16px; flex:1 1 300px; min-width:270px; }
+    .card h3 { margin:0 0 8px; font-size:20px; color:#10b981; }
+    .card p { color:#cbd5e1; font-size:15px; }
+    .price { font-weight:800; color:#f59e0b; margin-top:6px; }
+    .btn { display:inline-block; padding:10px 14px; border-radius:12px; font-weight:800; border:none; cursor:pointer; }
+    .btn-primary { background:#3b82f6; color:#fff; }
+    .btn-secondary { background:#10b981; color:#062b2b; }
+    .btn-outline { background:transparent; color:#93c5fd; border:1px solid #334155; }
+    .btn-ghost { background:transparent; color:#e5e7eb; border:0; }
+    .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+    input, select { width:100%; padding:10px; border-radius:12px; border:1px solid #334155; background:#0b1220; color:#fff; }
+    label { display:block; margin-bottom:6px; color:#93c5fd; font-weight:700; }
+    .numbers { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:12px; margin-top:12px; }
+    .num { background:#0b1220; border:1px solid #334155; border-radius:12px; padding:12px; display:flex; flex-direction:column; gap:8px; }
+    .num-header { display:flex; justify-content:space-between; align-items:center; }
+    .num-main { font-size:18px; font-weight:800; }
+    .tag { display:inline-flex; align-items:center; gap:6px; background:#0b1220; border:1px dashed #334155; padding:6px 8px; border-radius:999px; font-size:12px; color:#93c5fd; }
+    .free { border:2px solid #10b981; }
+    .tag-free { background:#032d27; color:#10b981; border-color:#0f6a56; }
+    .actions { display:flex; gap:8px; }
+    .copy-btn { background:#1d4ed8; color:#fff; border:none; padding:8px 10px; border-radius:8px; cursor:pointer; font-weight:700; }
+    .copy-btn:hover { background:#2563eb; }
+    .pill { display:inline-flex; align-items:center; gap:6px; background:#0b1220; border:1px solid #334155; padding:6px 8px; border-radius:999px; font-size:12px; color:#93c5fd; }
+    .cols-2 { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+    .cols-3 { display:grid; grid-template-columns: 1fr 1fr 1fr; gap:12px; }
+    .footer { background:#111827; color:#94a3b8; padding:18px; text-align:center; margin-top:16px; border-top:1px solid #1f2937; }
+    .hero { display:grid; grid-template-columns:1.2fr 1fr; gap:16px; }
+    .box { background:#0b1220; border:1px solid #334155; border-radius:14px; padding:16px; }
+    .divider { height:1px; background:#1f2937; margin:8px 0; }
+    .badge { display:inline-flex; align-items:center; gap:6px; padding:6px 10px; border-radius:999px; font-size:12px; }
+    .badge-green { background:#032d27; color:#10b981; border:1px solid #0f6a56; }
+    .badge-blue { background:#132035; color:#93c5fd; border:1px solid #334155; }
+    .sublabel { color:#a1a1aa; font-size:12px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌐 Alghareeb Number — الغريب نمبر</h1>
+    <p>واجهة كاملة: شراء، عروض، أرقام حسب الدولة، نسخ سريع وفتح واتساب، وتمييز الأرقام المجانية طويلة المدى</p>
+  </header>
+
+  <nav>
+    <a href="#buy">شراء</a>
+    <a href="#offers">عروض</a>
+    <a href="#numbers">الأرقام</a>
+    <a href="#contact">تواصل بالإدارة</a>
+  </nav>
+
+  <main>
+    <!-- BUY -->
+    <section id="buy">
+      <h2>🛒 شراء الباقات</h2>
+      <p>اختر الباقة المناسبة واستلم أرقامك مباشرة.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>باقة يومية</h3>
+          <p>رقم صالح لمدة 24 ساعة، مناسب للمهام السريعة.</p>
+          <div class="price">3$</div>
+          <div class="row"><button class="btn btn-primary">شراء الآن</button><span class="pill">تسليم فوري</span></div>
+        </div>
+        <div class="card">
+          <h3>باقة أسبوعية</h3>
+          <p>رقم فعّال لمدة 7 أيام مع دعم أساسي.</p>
+          <div class="price">9$</div>
+          <div class="row"><button class="btn btn-primary">شراء الآن</button><span class="pill">تخفيض 15%</span></div>
+        </div>
+        <div class="card">
+          <h3>باقة شهرية</h3>
+          <p>رقم ثابت لمدة 30 يوم، مع أولوية دعم.</p>
+          <div class="price">20$</div>
+          <div class="row"><button class="btn btn-primary">شراء الآن</button><span class="pill">رقم إضافي عند الطلب</span></div>
+        </div>
+      </div>
+      <div class="grid" style="margin-top:12px;">
+        <div class="card"><h3>الدفع</h3><p>طرق دفع مرنة.</p><div class="divider"></div><span class="badge badge-blue">بطاقات</span> <span class="badge badge-blue">محافظ</span></div>
+        <div class="card"><h3>التسليم</h3><p>تسليم آلي بعد التأكيد.</p><div class="divider"></div><span class="badge badge-green">فوري</span></div>
+        <div class="card"><h3>الدعم</h3><p>تواصل سريع لحل أي مشكلة.</p><div class="divider"></div><span class="badge badge-blue">24/7</span></div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section id="offers">
+      <h2>🎁 عروض خاصة</h2>
+      <p>عروض متجددة، يتم ترتيبها عشوائيًا في كل زيارة.</p>
+      <div id="offersGrid" class="grid">
+        <div class="card">
+          <h3>خصم 50%</h3>
+          <p>على الباقة الأسبوعية لفترة محدودة.</p>
+          <button class="btn btn-outline">تفاصيل العرض</button>
+        </div>
+        <div class="card">
+          <h3>رقم إضافي مجاني</h3>
+          <p>مع كل باقة شهرية.</p>
+          <button class="btn btn-outline">تفاصيل العرض</button>
+        </div>
+        <div class="card">
+          <h3>تجربة 24 ساعة</h3>
+          <p>جرّب الخدمة قبل الشراء الكامل.</p>
+          <button class="btn btn-outline">تفاصيل العرض</button>
+        </div>
+        <div class="card">
+          <h3>ترقية مجانية</h3>
+          <p>من اليومي إلى الأسبوعي لأول شراء.</p>
+          <button class="btn btn-outline">تفاصيل العرض</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUMBERS -->
+    <section id="numbers">
+      <h2>📇 الأرقام حسب الدولة</h2>
+      <p class="muted">اختر دولة لعرض 10 أرقام مع الرمز الدولي. يتم تمييز بعض الأرقام بأنها مجانية وطويلة المدى.</p>
+
+      <div class="hero">
+        <div class="box">
+          <div class="cols-2">
+            <div>
+              <label for="country">الدولة</label>
+              <select id="country"></select>
+              <div class="sublabel">قائمة موسعة تتضمن أكثر من 100 دولة</div>
+            </div>
+            <div>
+              <label for="digitsLen">عدد الخانات بعد الرمز</label>
+              <select id="digitsLen">
+                <option value="8">8</option>
+                <option value="9" selected>9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+              </select>
+              <div class="sublabel">اضبط الطول المطلوب للأرقام</div>
+            </div>
+          </div>
+          <div class="row" style="margin-top:10px;">
+            <button class="btn btn-primary" id="showBtn">عرض 10 أرقام</button>
+            <button class="btn btn-outline" id="shuffleBtn">إعادة ترتيب الأرقام</button>
+            <button class="btn btn-outline" id="clearBtn">تفريغ القائمة</button>
+          </div>
+          <div id="numbersList" class="numbers"></div>
+        </div>
+
+        <div class="box">
+          <h3 style="color:#60a5fa; margin:0 0 10px;">اختيارات سريعة</h3>
+          <div class="cols-3">
+            <button class="btn btn-ghost quick" data-code="+967">اليمن</button>
+            <button class="btn btn-ghost quick" data-code="+966">السعودية</button>
+            <button class="btn btn-ghost quick" data-code="+971">الإمارات</button>
+            <button class="btn btn-ghost quick" data-code="+90">تركيا</button>
+            <button class="btn btn-ghost quick" data-code="+44">المملكة المتحدة</button>
+            <button class="btn btn-ghost quick" data-code="+1">الولايات المتحدة</button>
+            <button class="btn btn-ghost quick" data-code="+91">الهند</button>
+            <button class="btn btn-ghost quick" data-code="+81">اليابان</button>
+            <button class="btn btn-ghost quick" data-code="+86">الصين</button>
+          </div>
+          <p class="muted" style="margin-top:10px;">اضغط زر لتعبئة الدولة تلقائيًا ثم اعرض الأرقام.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>📞 تواصل بالإدارة</h2>
+      <p>للاستفسارات والطلبات الخاصة.</p>
+      <div class="row">
+        <button class="btn btn-secondary" onclick="window.location.href='https://t.me/V_I_p_R1'">فتح تيليجرام @V_I_p_R1</button>
+        <button class="btn btn-outline" id="copyIdBtn">نسخ المعرف</button>
+        <span class="muted" id="copyStatus"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    جميع الحقوق محفوظة © Alghareeb Number — الغريب نمبر
+  </footer>
+
+  <script>
+    // عروض: تبديل ترتيب عشوائي
+    (function shuffleOffers(){
+      const grid = document.getElementById('offersGrid');
+      const cards = Array.from(grid.children);
+      for (let i = cards.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        grid.insertBefore(cards[j], cards[i]);
+      }
+    })();
+
+    // نسخ معرف الإدارة
+    document.getElementById('copyIdBtn').addEventListener('click', async () => {
+      const id = '@V_I_p_R1';
+      try {
+        await navigator.clipboard.writeText(id);
+        document.getElementById('copyStatus').textContent = 'تم نسخ المعرف ✓';
+        setTimeout(()=> document.getElementById('copyStatus').textContent = '', 1500);
+      } catch {
+        document.getElementById('copyStatus').textContent = 'انسخ يدويًا: ' + id;
+      }
+    });
+
+    // قائمة دول كبيرة (120 دولة تقريبًا)
+    const COUNTRIES = [
+      { name:'اليمن', code:'+967' }, { name:'السعودية', code:'+966' }, { name:'الإمارات', code:'+971' },
+      { name:'الكويت', code:'+965' }, { name:'عُمان', code:'+968' }, { name:'قطر', code:'+974' },
+      { name:'البحرين', code:'+973' }, { name:'الأردن', code:'+962' }, { name:'العراق', code:'+964' },
+      { name:'لبنان', code:'+961' }, { name:'سوريا', code:'+963' }, { name:'فلسطين', code:'+970' },
+      { name:'مصر', code:'+20' }, { name:'المغرب', code:'+212' }, { name:'الجزائر', code:'+213' },
+      { name:'تونس', code:'+216' }, { name:'ليبيا', code:'+218' }, { name:'السودان', code:'+249' },
+      { name:'تشاد', code:'+235' }, { name:'جيبوتي', code:'+253' }, { name:'الصومال', code:'+252' },
+      { name:'إثيوبيا', code:'+251' }, { name:'إريتريا', code:'+291' }, { name:'جنوب السودان', code:'+211' },
+      { name:'تركيا', code:'+90' }, { name:'إيران', code:'+98' }, { name:'أفغانستان', code:'+93' },
+      { name:'باكستان', code:'+92' }, { name:'الهند', code:'+91' }, { name:'بنغلاديش', code:'+880' },
+      { name:'سريلانكا', code:'+94' }, { name:'نيبال', code:'+977' }, { name:'بوتان', code:'+975' },
+      { name:'منغوليا', code:'+976' }, { name:'الصين', code:'+86' }, { name:'تايوان', code:'+886' },
+      { name:'هونغ كونغ', code:'+852' }, { name:'ماكاو', code:'+853' }, { name:'كوريا الجنوبية', code:'+82' },
+      { name:'كوريا الشمالية', code:'+850' }, { name:'اليابان', code:'+81' }, { name:'سنغافورة', code:'+65' },
+      { name:'ماليزيا', code:'+60' }, { name:'إندونيسيا', code:'+62' }, { name:'الفلبين', code:'+63' },
+      { name:'تايلاند', code:'+66' }, { name:'فيتنام', code:'+84' }, { name:'لاوس', code:'+856' },
+      { name:'كمبوديا', code:'+855' }, { name:'ميانمار', code:'+95' }, { name:'بروناي', code:'+673' },
+      { name:'أستراليا', code:'+61' }, { name:'نيوزيلندا', code:'+64' }, { name:'فيجي', code:'+679' },
+      { name:'بابوا غينيا الجديدة', code:'+675' }, { name:'جزر سليمان', code:'+677' }, { name:'فانواتو', code:'+678' },
+      { name:'ساموا', code:'+685' }, { name:'تونغا', code:'+676' }, { name:'توفالو', code:'+688' },
+      { name:'كيريباس', code:'+686' }, { name:'بالاو', code:'+680' }, { name:'جزر مارشال', code:'+692' },
+      { name:'روسيا', code:'+7' }, { name:'أوكرانيا', code:'+380' }, { name:'بيلاروس', code:'+375' },
+      { name:'مولدوفا', code:'+373' }, { name:'رومانيا', code:'+40' }, { name:'بلغاريا', code:'+359' },
+      { name:'صربيا', code:'+381' }, { name:'ألبانيا', code:'+355' }, { name:'كرواتيا', code:'+385' },
+      { name:'سلوفينيا', code:'+386' }, { name:'التشيك', code:'+420' }, { name:'سلوفاكيا', code:'+421' },
+      { name:'هنغاريا', code:'+36' }, { name:'النمسا', code:'+43' }, { name:'سويسرا', code:'+41' },
+      { name:'ألمانيا', code:'+49' }, { name:'إيطاليا', code:'+39' }, { name:'فرنسا', code:'+33' },
+      { name:'بلجيكا', code:'+32' }, { name:'هولندا', code:'+31' }, { name:'لوكسمبورغ', code:'+352' },
+      { name:'ليختنشتاين', code:'+423' }, { name:'الدنمارك', code:'+45' }, { name:'السويد', code:'+46' },
+      { name:'النرويج', code:'+47' }, { name:'آيسلندا', code:'+354' }, { name:'أيرلندا', code:'+353' },
+      { name:'المملكة المتحدة', code:'+44' }, { name:'إسبانيا', code:'+34' }, { name:'البرتغال', code:'+351' },
+      { name:'اليونان', code:'+30' }, { name:'قبرص', code:'+357' }, { name:'مالطا', code:'+356' },
+      { name:'أندورا', code:'+376' }, { name:'موناكو', code:'+377' }, { name:'سان مارينو', code:'+378' },
+      { name:'الفاتيكان', code:'+39' }, { name:'الولايات المتحدة', code:'+1' }, { name:'كندا', code:'+1' },
+      { name:'المكسيك', code:'+52' }, { name:'جواتيمالا', code:'+502' }, { name:'هندوراس', code:'+504' },
+      { name:'السلفادور', code:'+503' }, { name:'نيكاراغوا', code:'+505' }, { name:'كوستاريكا', code:'+506' },
+      { name:'بنما', code:'+507' }, { name:'كوبا', code:'+53' }, { name:'جمهورية الدومينيكان', code:'+1' },
+      { name:'جامايكا', code:'+1' }, { name:'هايتي', code:'+509' }, { name:'ترينيداد وتوباغو', code:'+1' },
+      { name:'بربادوس', code:'+1' }, { name:'سانت لوسيا', code:'+1' }, { name:'غرينادا', code:'+1' },
+      { name:'سانت كيتس ونيفيس', code:'+1' }, { name:'بليز', code:'+501' }, { name:'غويانا', code:'+592' },
+      { name:'سورينام', code:'+597' }, { name:'البرازيل', code:'+55' }, { name:'الأرجنتين', code:'+54' },
+      { name:'تشيلي', code:'+56' }, { name:'بيرو', code:'+51' }, { name:'كولومبيا', code:'+57' },
+      { name:'فنزويلا', code:'+58' }, { name:'بوليفيا', code:'+591' }, { name:'باراغواي', code:'+595' },
+      { name:'أوروغواي', code:'+598' }, { name:'الإكوادور', code:'+593' }, { name:'نيجيريا', code:'+234' },
+      { name:'غانا', code:'+233' }, { name:'ساحل العاج', code:'+225' }, { name:'السنغال', code:'+221' },
+      { name:'غامبيا', code:'+220' }, { name:'مالي', code:'+223' }, { name:'النيجر', code:'+227' },
+      { name:'بوركينا فاسو', code:'+226' }, { name:'توغو', code:'+228' }, { name:'بنين', code:'+229' },
+      { name:'الكاميرون', code:'+237' }, { name:'جمهورية أفريقيا الوسطى', code:'+236' }, { name:'غينيا الاستوائية', code:'+240' },
+      { name:'الغابون', code:'+241' }, { name:'الكونغو', code:'+242' }, { name:'الكونغو الديموقراطية', code:'+243' },
+      { name:'رواندا', code:'+250' }, { name:'بوروندي', code:'+257' }, { name:'أوغندا', code:'+256' },
+      { name:'كينيا', code:'+254' }, { name:'تنزانيا', code:'+255' }, { name:'موزمبيق', code:'+258' },
+      { name:'مدغشقر', code:'+261' }, { name:'جزر القمر', code:'+269' }, { name:'موريشيوس', code:'+230' },
+      { name:'سيشل', code:'+248' }, { name:'سيراليون', code:'+232' }, { name:'ليبيريا', code:'+231' },
+      { name:'غينيا', code:'+224' }, { name:'غينيا بيساو', code:'+245' }, { name:'تشاد', code:'+235' },
+      { name:'السودان', code:'+249' }, { name:'ناميبيا', code:'+264' }, { name:'أنغولا', code:'+244' },
+      { name:'ليسوتو', code:'+266' }, { name:'إسواتيني', code:'+268' }, { name:'جنوب أفريقيا', code:'+27' }
+    ];
+
+    // تعبئة القائمة
+    const countrySel = document.getElementById('country');
+    COUNTRIES.forEach(c => {
+      const opt = document.createElement('option');
+      opt.value = c.code;
+      opt.dataset.name = c.name;
+      opt.textContent = `${c.name} (${c.code})`;
+      countrySel.appendChild(opt);
+    });
+    countrySel.value = '+967';
+
+    // أزرار سريعة
+    Array.from(document.querySelectorAll('.quick')).forEach(btn => {
+      btn.addEventListener('click', () => {
+        const code = btn.dataset.code;
+        const opt = Array.from(countrySel.options).find(o => o.value === code);
+        if (opt) countrySel.value = code;
+      });
+    });
+
+    // توليد أرقام
+    const digitsLenSel = document.getElementById('digitsLen');
+    const showBtn = document.getElementById('showBtn');
+    const shuffleBtn = document.getElementById('shuffleBtn');
+    const clearBtn = document.getElementById('clearBtn');
+    const numbersList = document.getElementById('numbersList');
+
+    function randomDigits(n) {
+      let s = '';
+      for (let i = 0; i < n; i++) s += Math.floor(Math.random() * 10);
+      return s;
+    }
+
+    function makeNumber(code, digitsLen) {
+      return `${code} ${randomDigits(digitsLen)}`;
+    }
+
+    function renderNumbers() {
+      const code = countrySel.value;
+      const digitsLen = parseInt(digitsLenSel.value, 10);
+      numbersList.innerHTML = '';
+
+      // اختر 4 أرقام مجانية طويلة المدى عشوائيًا
+      const freeIndexes = new Set();
+      while (freeIndexes.size < 4) {
+        freeIndexes.add(Math.floor(Math.random() * 10));
+      }
+
+      for (let i = 0; i < 10; i++) {
+        const num = makeNumber(code, digitsLen);
+        const item = document.createElement('div');
+        const isFree = freeIndexes.has(i);
+        item.className = 'num' + (isFree ? ' free' : '');
+
+        const header = document.createElement('div');
+        header.className = 'num-header';
+        const left = document.createElement('div');
+        left.className = 'muted';
+        left.textContent = `الدولة: ${countrySel.options[countrySel.selectedIndex].dataset.name}`;
+        const right = document.createElement('span');
+        right.className = 'tag';
+        right.textContent = 'صلاحية ممتدة';
+        header.appendChild(left);
+        header.appendChild(right);
+
+        const main = document.createElement('div');
+        main.className = 'num-main';
+        main.textContent = num;
+
+        const tags = document.createElement('div');
+        tags.className = 'row';
+        if (isFree) {
+          const freeTag = document.createElement('span');
+          freeTag.className = 'tag tag-free';
+          freeTag.textContent = 'مجاني • مدة طويلة';
+          tags.appendChild(freeTag);
+        } else {
+          const paidTag = document.createElement('span');
+          paidTag.className = 'tag';
+          paidTag.textContent = 'مدفوع';
+          tags.appendChild(paidTag);
+        }
+        const compat = document.createElement('span');
+        compat.className = 'tag';
+        compat.textContent = 'متوافق مع واتساب';
+        tags.appendChild(compat);
+
+        const actions = document.createElement('div');
+        actions.className = 'actions';
+        const copyBtn = document.createElement('button');
+        copyBtn.className = 'copy-btn';
+        copyBtn.textContent = 'نسخ الرقم';
+        copyBtn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(num);
+            copyBtn.textContent = 'تم النسخ ✓';
+            setTimeout(()=> copyBtn.textContent = 'نسخ الرقم', 1500);
+          } catch {
+            alert('انسخ يدويًا: ' + num);
+          }
+        });
+        const waBtn = document.createElement('button');
+        waBtn.className = 'btn btn-outline';
+        waBtn.textContent = 'فتح واتساب';
+        waBtn.addEventListener('click', () => {
+          const waLink = `https://wa.me/${num.replace(/\D/g, '')}`;
+          window.open(waLink, '_blank');
+        });
+        actions.appendChild(copyBtn);
+        actions.appendChild(waBtn);
+
+        item.appendChild(header);
+        item.appendChild(main);
+        item.appendChild(tags);
+        item.appendChild(actions);
+        numbersList.appendChild(item);
+      }
+    }
+
+    function shuffleNumbers() {
+      const nodes = Array.from(numbersList.children);
+      for (let i = nodes.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        numbersList.insertBefore(nodes[j], nodes[i]);
+      }
+    }
+
+    showBtn.addEventListener('click', renderNumbers);
+    shuffleBtn.addEventListener('click', shuffleNumbers);
+    clearBtn.addEventListener('click', () => { numbersList.innerHTML = ''; });
+
+    // عرض أولي
+    renderNumbers();
+  </script>
+</body>
+</html>
